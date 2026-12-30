@@ -1,0 +1,7 @@
+# 运行时生成的数据，不随源码发布
+generated-data/
+
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+*$py.class
